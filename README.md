@@ -1,7 +1,11 @@
 # E-Commerce Big Data Analytics & Customer Intelligence System
 **Mata Kuliah: Teknologi Big Data (Semester 5)**
 
-Sistem analisis data skala besar (*Big Data Analytics Pipeline*) untuk menganalisis pola dan tren penjualan pada platform e-commerce (Tokopedia) berdasarkan data transaksi, katalog produk, dan profil pelanggan menggunakan **Arsitektur Lambda (Apache Kafka, MongoDB, Apache Spark, dan Streamlit)**.
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/akbarlubis247/Projek_BigDat-Ecommerce/blob/main/Projek_BigData_Ecommerce.ipynb)
+
+Sistem analisis data skala besar (*Big Data Analytics Pipeline*) untuk menganalisis pola dan tren penjualan pada platform e-commerce (Tokopedia) berdasarkan data transaksi, katalog produk, dan profil pelanggan menggunakan **Arsitektur Lambda (Apache Kafka, MongoDB, Apache Spark, FastAPI + Apache ECharts, dan Streamlit)**.
+
+> **🚀 Coba Langsung Tanpa Install (Google Colab):** Klik tombol **Open in Colab** di atas (atau unggah file `Projek_BigData_Ecommerce.ipynb` ke Google Colab), lalu jalankan **Sel 1 & Sel 2** untuk menyalakan Web Dashboard **DATA INSIGHT** lengkap dengan **Link Publik** gratis!
 
 ---
 
