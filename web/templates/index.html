@@ -7,7 +7,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/static/css/style.css?v=3" />
+  <link rel="stylesheet" href="/static/css/style.css?v=4" />
   <script src="/static/vendor/echarts.min.js"></script>
 </head>
 <body>
@@ -108,13 +108,8 @@
       </nav>
 
       <div class="side-foot">
-        <div class="side-status">
-          <span id="sidebar-source-dot" class="dot"></span>
-          <span id="sidebar-source-title">Dataset Tokopedia</span>
-        </div>
         <div class="side-credit">
           <b>Teknologi Big Data</b>
-          <span>Proyek Akademik · IPB University</span>
         </div>
       </div>
     </aside>
@@ -137,13 +132,6 @@
             <b id="breadcrumb-current">Market Overview</b>
           </div>
         </div>
-        <div class="actions">
-          <button id="btn-top-dataset" class="pill" type="button" title="Kelola atau unggah dataset CSV">
-            <span id="top-source-dot" class="dot"></span>
-            <span id="top-source-label">Dataset Tokopedia</span>
-          </button>
-          <div class="avatar" title="Teknologi Big Data — IPB University">BD</div>
-        </div>
       </div>
 
       <!-- Page Heading -->
@@ -152,13 +140,6 @@
           <div id="page-eyebrow" class="eyebrow">E-COMMERCE INTELLIGENCE / INDONESIA</div>
           <h1 id="page-title">Market Overview</h1>
           <div id="page-subtitle" class="sub">Ringkasan performa katalog dan aktivitas pasar e-commerce Tokopedia.</div>
-        </div>
-        <div class="dataset-meta">
-          <div class="dataset">
-            <span id="meta-source-dot" class="dot"></span>
-            <span id="meta-dataset-text">Memuat dataset...</span>
-          </div>
-          <div id="meta-updated" class="meta-time">Sinkronisasi data...</div>
         </div>
       </section>
 
@@ -988,6 +969,6 @@ print(f"PySpark MLlib Silhouette: {evaluator.evaluate(predictions):.4f}")</texta
   </div>
 
   <div id="toast-root" class="toast-root" aria-live="polite"></div>
-  <script src="/static/js/app.js?v=3"></script>
+  <script src="/static/js/app.js?v=4"></script>
 </body>
 </html>

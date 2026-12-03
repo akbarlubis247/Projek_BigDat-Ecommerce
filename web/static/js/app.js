@@ -329,26 +329,6 @@ function populateFilterOptions(meta) {
 
 function syncSourceUI(meta) {
   const isCustom = meta.source === 'custom';
-  ['sidebar-source-dot', 'top-source-dot', 'meta-source-dot'].forEach((id) => {
-    document.getElementById(id).classList.toggle('custom', isCustom);
-  });
-
-  document.getElementById('sidebar-source-title').textContent = isCustom
-    ? truncate(meta.filename, 20)
-    : 'Dataset Tokopedia';
-  document.getElementById('top-source-label').textContent = isCustom
-    ? `Kustom: ${truncate(meta.filename, 18)}`
-    : 'Dataset Tokopedia';
-
-  document.getElementById('meta-dataset-text').innerHTML = isCustom
-    ? `Dataset aktif <b>${escapeHtml(meta.filename)}</b> · ${fmtInt(meta.total_rows)} produk`
-    : `Dataset aktif <b>Tokopedia</b> · ${fmtInt(meta.total_rows)} produk`;
-
-  if (state.lastUpdated) {
-    const hh = String(state.lastUpdated.getHours()).padStart(2, '0');
-    const mm = String(state.lastUpdated.getMinutes()).padStart(2, '0');
-    document.getElementById('meta-updated').textContent = `Diperbarui pukul ${hh}:${mm} WIB`;
-  }
 
   document.getElementById('upload-current-status').innerHTML = isCustom
     ? `Status saat ini: menggunakan dataset kustom <b>${escapeHtml(meta.filename)}</b> (${fmtInt(meta.total_rows)} produk · ${fmtInt(meta.total_merchants)} toko).`
@@ -1162,7 +1142,6 @@ function bindEvents() {
     btn.addEventListener('click', () => navigateTo(btn.dataset.goto));
   });
 
-  document.getElementById('btn-top-dataset').addEventListener('click', () => navigateTo('unggah'));
   document.getElementById('btn-goto-overview').addEventListener('click', () => navigateTo('ringkasan'));
 
   document.getElementById('btn-mobile-menu').addEventListener('click', openMobileSidebar);
